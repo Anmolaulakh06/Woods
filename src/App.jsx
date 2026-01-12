@@ -1,5 +1,5 @@
 import React from 'react'
-import Hero from './components/hero'
+import Hero from './components/Hero'
 import Chairs from './components/chairs'
 import Quality from './components/Quality'
 import Design from './components/Design'
